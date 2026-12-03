@@ -46,22 +46,6 @@ make
 
 The program accepts one `.rt` scene path and opens a render window. Rendering progress is printed in the terminal; close the window using its window controls (or the configured MiniLibX exit key).
 
-### Make targets
-
-| Target              | Description                                                              |
-| ------------------- | ------------------------------------------------------------------------ |
-| `make` / `make all` | Build `hugeRT` (the default target).                                     |
-| `make test`         | Build the program if needed and run `unit_tests/tests.sh`.               |
-| `make clean`        | Remove compiled project object files.                                    |
-| `make fclean`       | Run `clean` and remove `hugeRT` and `debugRT`.                           |
-| `make re`           | Clean fully and rebuild.                                                 |
-| `make debug`        | Build and launch the debug executable (`gdb` on Linux, `lldb` on macOS). |
-| `make leak`         | Run the normal executable under Valgrind with `worlds/invalid.rt`.       |
-| `make vgdb`         | Run the debug executable under Valgrind's GDB integration.               |
-| `make help`         | Print the Makefile's brief target summary.                               |
-
-The Makefile also defines library maintenance targets (`libft`, `minilibx`, `libclean`, `libre`, `ffclean`, and `fre`) and an `lsp` target that generates a compilation database using `bear`.
-
 ## Scene files (`.rt`)
 
 A scene is a line-oriented text file. Vectors and colors are comma-separated triples with no spaces inside the triple (for example, `1,0,-3` or `255,128,0`). Blank lines and lines beginning with `#` are accepted. The parser recognizes these principal record identifiers:
@@ -120,10 +104,6 @@ Try one with:
 - **`include/miniRT.h`** and **`include/prototypes_miniRT.h`** are the project headers.
 - **`worlds/`** contains sample scenes; **`texture_files/`** holds their XPM assets.
 - **`misc/unit_tests/`** contains feature-oriented tests and their runner. `unit_tests/` also holds support/test-library files.
-
-## Screenshots
-
-No rendered screenshot files are currently included in the repository. Add render images here when available.
 
 ## Credits
 
