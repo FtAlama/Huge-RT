@@ -21,11 +21,13 @@ Inspired by [_The Ray Tracer Challenge_](https://pragprog.com/titles/jbtracer/th
 
 ## Screenshots
 
-![Beach scene](images_readme/beach.png)
-
-![Chapel scene](images_readme/chapel.png)
-
-![Book cover render](images_readme/book_cover.png)
+<table>
+  <tr>
+    <td align="center"><img src="images_readme/book_cover.png" width="320"><br><b>Book cover</b></td>
+    <td align="center"><img src="images_readme/beach.png" width="320"><br><b>Beach</b></td>
+    <td align="center"><img src="images_readme/chapel.png" width="320"><br><b>Chapel</b></td>
+  </tr>
+</table>
 
 ## Build and run
 
@@ -110,49 +112,6 @@ Try one with:
 ```
 
 ## Project structure
-
-```text
-.
-├── Makefile
-├── include/
-│   ├── miniRT.h
-│   └── prototypes_miniRT.h
-├── libs/
-│   ├── libft/
-│   ├── minilibx_linux/
-│   └── minilibx_opengl/
-├── misc/
-│   └── unit_tests/
-│       ├── features/
-│       ├── requirements.txt
-│       └── tests.sh
-├── src/
-│   ├── 0_main.c
-│   ├── 1_parsing/
-│   │   ├── 1_count_and_check/
-│   │   ├── 2_parse_and_alloc/
-│   │   │   ├── 2_parse_objects/
-│   │   │   └── 3_parse_optionals/
-│   │   └── 3_parsing_utils/
-│   ├── 2_objects/
-│   │   ├── 1_materials/
-│   │   ├── 2_patterns/
-│   │   └── 3_textures/
-│   ├── 3_ray_tracing/
-│   │   ├── calc_colors/
-│   │   ├── intersections/
-│   │   └── normal_vectors/
-│   ├── 8_math/
-│   │   ├── matrices/
-│   │   └── tuples/
-│   └── 9_utils/
-├── texture_files/
-│   ├── *.xpm
-│   └── cube/{beach,chapel,wood}/
-├── unit_tests/
-└── worlds/
-    └── *.rt
-```
 
 - **`src/1_parsing/`** validates and parses scene files.
 - **`src/2_objects/`** contains object, material, pattern, and texture code.

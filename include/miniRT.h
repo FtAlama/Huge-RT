@@ -17,10 +17,10 @@
 # define POINT	1.0
 # define VECTOR	0.0
 
-# define WIDTH	800
-# define HEIGHT 800
-//# define WIDTH	1400
-//# define HEIGHT 1400
+// # define WIDTH	800
+// # define HEIGHT 800
+# define WIDTH	1400
+# define HEIGHT 1400
 
 
 
